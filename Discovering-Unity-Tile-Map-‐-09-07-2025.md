@@ -1,4 +1,0 @@
-- Well today i discovered how tile map works. Basically it's how we can create a world in 2D games.
-- [ ] Trying to get auto tiling works better, sometimes it's perfect and sometimes it places wrong tile.
-- Auto tiling was done by [fidwing](https://github.com/fidwig) but I decided to done it myself to understand better.
-- Got some issue with tile map collider but I think I know what I missed : resetting collider.
