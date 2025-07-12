@@ -51,3 +51,33 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 ### 📸 Screenshot of the Day
 
 <img width="1280" height="720" alt="Image Sequence_001_0000" src="https://github.com/user-attachments/assets/fa1e5a90-c340-4ce9-86e8-38f79d62353f" />
+
+# Day 3 : Short jump and wall jump 
+
+## 🗓️ July 12, 2025
+
+### ✅ What I Did
+
+- [x] Implemented wall jump and short jump. Depends on when you released jump button.
+- [x] Improve some physics shapes of tile map.
+- [x] Smooth running
+- [x] Smooth falling when hitting ceil or falling.
+
+### ❗ Problems Encountered
+
+* Player was falling too abrutly when hitting top : At first I have decided to use raycast to detect the ceil hit. Passed 2 hours to debug why my raycast was always return true, It was because the raycast was hitting my collider 2D. So I deactivated "Queries collider at start...".
+* Later, I discovered that methods was not ideal because raycasting every time might be not efficient, so I have decided to use the normal since Slide API return what he hit, at fist i didn't know how to detect top collision since the API return when he slides. Key was to use the normal of the surface that he hit.
+* Character was going through walls, since i have deactivated the querry collider at start and Slide API use also raycasting, it was causing this issue mainly.
+
+### 💡 What I Learned / Discovered
+
+* Using normals to detect which side i'm hitting. Useful for wall jump and ceil collision.
+* How to handle better gravity with a Kinematic Body. Of course a kinematic body does not respond to add force etc but slide API can use some gravity. So modifying this gravity when jumping or wall jumping enhance the smoothness of jump.
+* You can set some layer mask to only compute collision detection to certain object. In my case i have a layer ground so the kinematic body collision will be computed only with this object.
+
+### 🔜 Next Steps
+
+* [ ] Animation
+
+
+
