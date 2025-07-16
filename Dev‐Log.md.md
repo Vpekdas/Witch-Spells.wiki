@@ -52,6 +52,8 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 
 <img width="1280" height="720" alt="Image Sequence_001_0000" src="https://github.com/user-attachments/assets/fa1e5a90-c340-4ce9-86e8-38f79d62353f" />
 
+***
+
 # Day 3 : Short jump and wall jump 
 
 ## 🗓️ July 12, 2025
@@ -79,5 +81,33 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 
 * [ ] Animation
 
+***
 
+# Day 4 : Camera control and Player Animation
 
+## 🗓️ July 15, 2025
+
+### ✅ What I Did
+
+- [x] All player animation works fine, from walking to dashing.
+- [x] Camera follow the player smoothly.
+
+### ❗ Problems Encountered
+
+* Adding a simple offset to camera was not enough to make the follow smooth, so using Lerp between initial position and desired position was a good idea to smooth all transition.
+* Animation switch between running to jump was delayed. It was because the option "has an exit time" was ticked. Unticking it make animation switch instantly without waiting to finish.
+
+### 💡 What I Learned / Discovered
+
+* Make smooth camera follow and transition.
+* Switch between basic sprites animations.
+
+### 🔜 Next Steps
+
+* [ ] Spells
+
+### 📸 Screenshot of the Day
+
+https://github.com/user-attachments/assets/c11c40e2-b547-4b25-8be7-a8e91b7303a1
+
+***
