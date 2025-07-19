@@ -111,3 +111,35 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 https://github.com/user-attachments/assets/c11c40e2-b547-4b25-8be7-a8e91b7303a1
 
 ***
+
+# Day 5 : Object Pooling and spell casting.
+
+## 🗓️ July 18, 2025
+
+### ✅ What I Did
+
+- [x] Spells are instanced one time and re used every time it's casted + caching component reference.
+- [x] Trigger collision for setActive(false).
+- [x] Animation for 2 spells.
+- [x] Fix weird line on tilemap.
+
+### ❗ Problems Encountered
+
+* It was not a real problem in my case but I was calling GetComponent for each spells when i needed to use it, now i use caching system so the reference to component is already stored and i call access easily.
+* Character is sliding sometimes, probably because of my custom physics shape which are not perfectly flat.
+
+### 💡 What I Learned / Discovered
+
+* Caching with a Dictionary.
+* If you set the pixel count of a sprites by his pixel size - 1, Unity blend better each tiles so no weird line appears.
+// https://discussions.unity.com/t/strange-lines-when-using-tilemap/641657/3
+
+### 🔜 Next Steps
+
+* [ ] Spells mechanics, decreasing health or immune for a period.
+
+### 📸 Screenshot of the Day
+
+https://github.com/user-attachments/assets/738b4161-0b80-489a-a35b-ce1da21251ea
+
+***
