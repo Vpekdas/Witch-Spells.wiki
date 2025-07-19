@@ -133,6 +133,7 @@ https://github.com/user-attachments/assets/c11c40e2-b547-4b25-8be7-a8e91b7303a1
 * Caching with a Dictionary.
 * If you set the pixel count of a sprites by his pixel size - 1, Unity blend better each tiles so no weird line appears.
 // https://discussions.unity.com/t/strange-lines-when-using-tilemap/641657/3
+* You can call a function during an animation, it's called Animation event.
 
 ### 🔜 Next Steps
 
