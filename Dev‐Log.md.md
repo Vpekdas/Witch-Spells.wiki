@@ -144,3 +144,33 @@ https://github.com/user-attachments/assets/c11c40e2-b547-4b25-8be7-a8e91b7303a1
 https://github.com/user-attachments/assets/738b4161-0b80-489a-a35b-ce1da21251ea
 
 ***
+
+# Day 6 : There are some slime !
+
+## 🗓️ July 19, 2025
+
+### ✅ What I Did
+
+- [x] Enemy are pooled like spell, so they are instanced one and can be re used. No garbage collection for them.
+- [x] Basic Spawn Manager
+- [x] Enemy can change direction if they hit a wall. They use a kinematic body 2D.
+
+### ❗ Problems Encountered
+
+* When i was calling getEnemyPooler from my Spawn Manager at his Start() method, the reference of enemy was always null. Took me 30 mins to guess it was because i should not call the getter so early. Moving it to Update() solved the issue of null reference. Problem might come from the fact that enemies are first set to active when they are instantiated even though i'm immediately setActive(false) in EnemyPooler.
+
+### 💡 What I Learned / Discovered
+
+* Dividing script by their use make my development easier for now, even though it's hard to design the architecture at beginning. For example, Spawn Pooler does not "invoke" enemy in scene, instead, it's Spawn Manager who calls Spawn Pooler and see if an enemy is available to be "invoked". Again, since it's pooling, the instantiating is done at the beginning of scene.
+
+### 🔜 Next Steps
+
+* [ ] Collision between Player and Enemy.
+* [ ] Better spawn management, so enemy can roam freely by appearing randomly.
+* [ ] Improve the auto tiling and start to design the world.
+
+### 📸 Screenshot of the Day
+
+https://github.com/user-attachments/assets/96327a0e-1006-4883-a994-948e3fd64344
+
+***
