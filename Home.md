@@ -1,1 +1,1 @@
-Welcome to the Witch-Spells wiki!
+Hi there, you can read my [Devlog](https://github.com/Vpekdas/Witch-Spells/wiki/Dev%E2%80%90Log.md) here !
