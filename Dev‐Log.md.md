@@ -174,3 +174,31 @@ https://github.com/user-attachments/assets/738b4161-0b80-489a-a35b-ce1da21251ea
 https://github.com/user-attachments/assets/96327a0e-1006-4883-a994-948e3fd64344
 
 ***
+
+# Day 7 : Spawn point and little cool cave.
+
+## 🗓️ July 21, 2025
+
+### ✅ What I Did
+
+- [x] Designed a little cave.
+- [x] Improved auto tiling and works perfectly for now.
+- [x] Spawn point mechanics : you can place a spawn point and a timer to make spawn a green slime.
+
+### ❗ Problems Encountered
+
+* Designing the architecture for the spawn mechanics was very hard to think about how it will works. I came to conclusion of detecting a safe area to make slime spawn. Safe area means no enemy entered in a X radius for Y passed time.
+
+### 💡 What I Learned / Discovered
+
+* Event Action, it allow me to not check every frame something. Spawn Manager does not check if each point needs an enemy. Instead, each Spawn Point subscribe to an event action and Spawn Manager just listen and ask to Spawn Pooler to give an enemy. Briefly : Spawn Point -> Spawn Manager -> Enemy Pooler.
+
+### 🔜 Next Steps
+
+* [ ] Collision between Player and Enemy.
+
+### 📸 Screenshot of the Day
+
+https://github.com/user-attachments/assets/5874a0e2-3e4a-414d-8ab8-eb4486826266
+
+***
