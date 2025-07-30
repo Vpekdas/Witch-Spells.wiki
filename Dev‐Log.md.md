@@ -79,7 +79,7 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 
 ### 🔜 Next Steps
 
-* [ ] Animation
+* [x] Animation
 
 ***
 
@@ -104,7 +104,7 @@ My character was sliding even i was not pressing any button ? Just noticed that 
 
 ### 🔜 Next Steps
 
-* [ ] Spells
+* [x] Spells
 
 ### 📸 Screenshot of the Day
 
@@ -137,7 +137,7 @@ https://github.com/user-attachments/assets/c11c40e2-b547-4b25-8be7-a8e91b7303a1
 
 ### 🔜 Next Steps
 
-* [ ] Spells mechanics, decreasing health or immune for a period.
+* [x] Spells mechanics, decreasing health or immune for a period.
 
 ### 📸 Screenshot of the Day
 
@@ -165,9 +165,9 @@ https://github.com/user-attachments/assets/738b4161-0b80-489a-a35b-ce1da21251ea
 
 ### 🔜 Next Steps
 
-* [ ] Collision between Player and Enemy.
-* [ ] Better spawn management, so enemy can roam freely by appearing randomly.
-* [ ] Improve the auto tiling and start to design the world.
+* [x] Collision between Player and Enemy.
+* [x] Better spawn management, so enemy can roam freely by appearing randomly.
+* [x] Improve the auto tiling and start to design the world.
 
 ### 📸 Screenshot of the Day
 
@@ -195,10 +195,39 @@ https://github.com/user-attachments/assets/96327a0e-1006-4883-a994-948e3fd64344
 
 ### 🔜 Next Steps
 
-* [ ] Collision between Player and Enemy.
+* [x] Collision between Player and Enemy.
 
 ### 📸 Screenshot of the Day
 
 https://github.com/user-attachments/assets/5874a0e2-3e4a-414d-8ab8-eb4486826266
+
+***
+
+# Day 8 : Very basic gameplay !
+
+## 🗓️ July 30, 2025
+
+### ✅ What I Did
+
+- [x] Player can die if he is hit too much times.
+- [x] Enemy can die if he took enough spells.
+- [x] Spells come out from a portal.
+
+### ❗ Problems Encountered
+
+* No problems 😄
+
+### 💡 What I Learned / Discovered
+
+* OnEnable() is a good method to use when "resetting" a pooled object and want to use again. So for example, i update the health of a pooled enemy to max health in this method.
+
+### 🔜 Next Steps
+
+* [ ] Implement the first boss ?
+* [ ] Think about game loop, some PNJ, exploration part.
+
+### 📸 Screenshot of the Day
+
+https://github.com/user-attachments/assets/eed37f22-0cd7-4398-ad86-c3f765fcaf61
 
 ***
